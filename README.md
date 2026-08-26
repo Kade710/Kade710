@@ -19,15 +19,15 @@
 🚀 Featured Projects
 
    Ubuntu SQL Server
-   ├── PostgreSQL backend
-   ├── Go monitoring agent
-   └── Rust TUI client
+   PostgreSQL backend
+   Go monitoring agent
+   Rust TUI client
 
    U-Server / Homelab
-   ├── Ubuntu Server
-   ├── Docker
-   ├── Minecraft server
-   └── Remote networking
+   Ubuntu Server
+   Docker
+   Minecraft server
+   Remote networking
 
 🔬 Currently Exploring
    Cybersecurity
@@ -39,10 +39,10 @@
 
 📫 Connect With Me
 
-email: Jonathonkanderson3@gamil.com
+[email](Jonathonkanderson3@gamil.com)
 
-www.linkedin.com/in/jonathon-anderson-821476361
+[LinkedIn](www.linkedin.com/in/jonathon-anderson-821476361)
 
-https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url
+[HackTheBox](https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url)
 
-https://app.joinhandshake.com/profiles/r35y5d
+[Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)

@@ -1,16 +1,49 @@
-## Hi there 👋
+## Hi, i"m Jonathon Anderson 👋
 
-<!--
-**Kade710/Kade710** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+💻 About Me
+   Computer Information Systems student
+   Homelab / server administration
+   Software development
+   HVAC & technical background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+   Go
+   Rust
+   SQL / PostgreSQL
+   Linux / Ubuntu
+   Docker
+   Git / GitHub
+   Tailscale
+
+🚀 Featured Projects
+
+   Ubuntu SQL Server
+   ├── PostgreSQL backend
+   ├── Go monitoring agent
+   └── Rust TUI client
+
+   U-Server / Homelab
+   ├── Ubuntu Server
+   ├── Docker
+   ├── Minecraft server
+   └── Remote networking
+
+🔬 Currently Exploring
+   Cybersecurity
+   Cloud computing
+   Server monitoring
+   Distributed computing
+
+🎓 Education & Certifications
+
+📫 Connect With Me
+
+email: Jonathonkanderson3@gamil.com
+
+LinkedIn: www.linkedin.com/in/jonathon-anderson-821476361
+
+HackTheBox: https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url
+
+Handshake: https://app.joinhandshake.com/profiles/r35y5d
+

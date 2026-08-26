@@ -1,38 +1,35 @@
 ## Hi, i"m Jonathon Anderson 👋
-
+---
 
 💻 About Me
-   Computer Information Systems student
-   Homelab / server administration
-   Software development
-  
+  - Computer Information Systems student
+  - Homelab / server administration
+  - Software development
+  ---
 🛠️ Tech Stack
-   Go
-   Rust
-   SQL / PostgreSQL
-   Linux / Ubuntu
-   Docker
-   Git / GitHub
-   Tailscale
-
+  - **Languages** Go, Rust, SQL
+  - **Database** PostgreSQL
+  - **Systems** Linux / Ubuntu
+  - **Tools** Docker, Git, GitHub, Tailscale
+   ---
 🚀 Featured Projects
 
-   Ubuntu SQL Server
-   PostgreSQL backend
-   Go monitoring agent
-   Rust TUI client
+  - Ubuntu SQL Server
+  - PostgreSQL backend
+  - Go monitoring agent
+  - Rust TUI client
 
-   U-Server / Homelab
-   Ubuntu Server
-   Docker
-   Minecraft server
-   Remote networking
+  - U-Server / Homelab
+  - Ubuntu Server
+  - Docker
+  - Minecraft server
+  - Remote networking
 
 🔬 Currently Exploring
-   Cybersecurity
-   Cloud computing
-   Server monitoring
-   Distributed computing
+  - Cybersecurity
+  - Cloud computing
+  - Server monitoring
+  - Distributed computing
 
 📫 Connect With Me
 

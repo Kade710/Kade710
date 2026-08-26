@@ -24,13 +24,13 @@
   - Docker
   - Minecraft server
   - Remote networking
-
+  ---
 🔬 Currently Exploring
   - Cybersecurity
   - Cloud computing
   - Server monitoring
   - Distributed computing
-
+  ---
 📫 Connect With Me
 
 [email](Jonathonkanderson3@gamil.com)

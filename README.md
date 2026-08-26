@@ -1,39 +1,42 @@
 ## Hi, I'm Jonathon Anderson 👋
 ---
 
-💻 About Me
+## 💻 About Me
   - Computer Information Systems student
   - Homelab / server administration
   - Software development
   ---
-🛠️ Tech Stack
+## 🛠️ Tech Stack
   - **Languages** Go, Rust, SQL
   - **Database** PostgreSQL
   - **Systems** Linux / Ubuntu
   - **Tools** Docker, Git, GitHub, Tailscale
    ---
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-  - Ubuntu SQL Server
+  ## Ubuntu SQL Server
+  
   - PostgreSQL backend
   - Go monitoring agent
   - Rust TUI client
 
-  - U-Server / Homelab
+  ## U-Server / Homelab
+  
   - Ubuntu Server
   - Docker
-  - Minecraft server
   - Remote networking
   ---
-🔬 Currently Exploring
+## 🔬 Currently Exploring
+  
   - Cybersecurity
   - Cloud computing
   - Server monitoring
   - Distributed computing
   ---
-📫 Connect With Me
+  
+## 📫 Connect With Me
 
-[email](Jonathonkanderson3@gamil.com)
+[Email](Jonathonkanderson3@gamil.com)
 
 [LinkedIn](www.linkedin.com/in/jonathon-anderson-821476361)
 

@@ -1,4 +1,4 @@
-## Hi, i"m Jonathon Anderson 👋
+## Hi, I'm Jonathon Anderson 👋
 ---
 
 💻 About Me

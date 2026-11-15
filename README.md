@@ -32,6 +32,7 @@
   - Cloud computing
   - Server monitoring
   - Distributed computing
+  - AI Modeling
   ---
   
 ## 📫 Connect With Me

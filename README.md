@@ -43,3 +43,5 @@
 [HackTheBox](https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url)
 
 [Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)
+
+[ZeroPower Consulting-X LLC](zeropowerconsultingxllc.com)

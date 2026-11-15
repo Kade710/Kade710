@@ -45,3 +45,5 @@
 [Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)
 
 [ZeroPower-X Consulting LLC](https://zeropower-xconsultingllc.com/)
+
+[Grafana](https://monitor.zeropower-xconsultingllc.com/public-dashboards/8af2032c7ff340d7a83a124fe5be5e2e)

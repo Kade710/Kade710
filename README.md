@@ -44,4 +44,4 @@
 
 [Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)
 
-[ZeroPower Consulting-X LLC](zeropowerconsultingxllc.com)
+[ZeroPower-X Consulting LLC](https://zeropower-xconsultingllc.com/)

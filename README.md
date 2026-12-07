@@ -147,9 +147,6 @@ My self-hosted environment includes Grafana monitoring for exploring infrastruct
 
 [Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)
 
-[ZeroPower-X Consulting LLC](https://zeropower-xconsultingllc.com/)
-
-
 ---
 
 *Building, learning, and improving systems one project at a time.*

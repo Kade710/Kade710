@@ -1,40 +1,142 @@
-## Hi, I'm Jonathon Anderson 👋
+# Hi, I'm Jonathon Anderson 👋
+
+**Computer Information Systems Student | Software Developer | Homelab Enthusiast | Cybersecurity Learner**
+
+Founder of **ZeroPower-X Consulting LLC (ZPX)**
+
 ---
 
 ## 💻 About Me
-  - Computer Information Systems student
-  - Homelab / server administration
-  - Software development
-  ---
-## 🛠️ Tech Stack
-  - **Languages** Go, Rust, SQL
-  - **Database** PostgreSQL
-  - **Systems** Linux / Ubuntu
-  - **Tools** Docker, Git, GitHub, Tailscale
-   ---
+
+I'm a Computer Information Systems student at Southern New Hampshire University, with a focus on software development, Linux system administration, cybersecurity, and infrastructure automation.
+
+I enjoy building practical solutions, managing self-hosted infrastructure, experimenting with artificial intelligence, and expanding my technical skills through hands-on projects.
+
+My long-term goal is to develop reliable, scalable systems that combine AI, automation, cybersecurity, and distributed computing.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Programming | Go, Rust, SQL, Python, PowerShell, Bash |
+| Databases | PostgreSQL |
+| Operating Systems | Ubuntu, Linux, Windows |
+| Infrastructure | Docker, SSH, Tailscale, Git, GitHub |
+| Monitoring | Grafana, Server Monitoring |
+| AI Development | Ollama, Local LLM Integration |
+| Cybersecurity | Network Reconnaissance, Linux and Windows Enumeration, Security Tooling |
+
+*My experience ranges from hands-on projects to technologies I'm actively learning.*
+
+---
+
 ## 🚀 Featured Projects
 
-  ## Ubuntu SQL Server
-  
-  - PostgreSQL backend
-  - Go monitoring agent
-  - Rust TUI client
+### 🤖 Project S.A.L.L.Y.
 
-  ## U-Server / Homelab
-  
-  - Ubuntu Server
-  - Docker
-  - Remote networking
-  ---
-## 🔬 Currently Exploring
-  
-  - Cybersecurity
-  - Cloud computing
-  - Server monitoring
-  - Distributed computing
-  - AI Modeling
-  ---
-  
+**Supervised AI Development and Automation Platform**
+
+An ongoing modular AI development project built primarily in Go, designed to support supervised software development, automated testing, diagnostics, and self-repair workflows.
+
+Key development objectives:
+
+- Human-approved code changes and deployments
+- Isolated development and testing environments
+- Local LLM integration through Ollama
+- Automated diagnostics and repair workflows
+- Future integration with cybersecurity, infrastructure, and research modules
+
+**Status:** Active development
+
+### 🖥️ U-Server / Homelab
+
+A self-managed Ubuntu-based environment used for software development, containerized applications, AI experimentation, and infrastructure monitoring.
+
+- Ubuntu Server administration
+- Docker container management
+- Remote network access
+- Monitoring and troubleshooting
+- Local AI model hosting
+- Infrastructure experimentation
+
+### 🗄️ Ubuntu SQL Server
+
+A software and database project involving:
+
+- PostgreSQL backend
+- Go-based monitoring agent
+- Rust terminal user interface (TUI)
+- Server monitoring and administration
+
+### 🛡️ Hack The Box Academy
+
+Continuing practical cybersecurity education through guided labs, technical exercises, and structured documentation.
+
+Current areas of study include:
+
+- Windows Command Prompt and PowerShell
+- Linux and Windows system enumeration
+- Network reconnaissance
+- Security assessment methodologies
+- Cybersecurity reporting and documentation
+
+---
+
+## 🏢 ZeroPower-X Consulting LLC
+
+Founder of **ZeroPower-X Consulting LLC**, a technology-focused business providing IT services and developing solutions in infrastructure management and automation.
+
+Areas of focus include:
+
+- IT Consulting
+- Server Management
+- Data Sanitization
+- PC Service and Repair
+- AI Development
+- Docker Solutions
+- Linux / Ubuntu Support
+- Security and Automation
+
+**Build • Secure • Deploy • Evolve**
+
+[Visit ZPX Website](https://zeropower-xconsultingllc.com/)
+
+---
+
+## 🎓 Education & Professional Development
+
+**Southern New Hampshire University**
+
+Bachelor of Science in Computer Information Systems — *In Progress*
+
+**Hack The Box Academy**
+
+Hands-on cybersecurity training — *In Progress*
+
+---
+
+## 🔬 Current Learning & Research Interests
+
+- Cybersecurity and security operations
+- Autonomous AI development with human oversight
+- Cloud infrastructure and computing
+- Distributed computing
+- Software engineering and automation
+- Homelab infrastructure
+- AI-assisted diagnostics and monitoring
+
+---
+
+## 📊 Infrastructure Monitoring
+
+My self-hosted environment includes Grafana monitoring for exploring infrastructure visibility and operational performance.
+
+[View Grafana Public Dashboard](https://monitor.zeropower-xconsultingllc.com/public-dashboards/8af2032c7ff340d7a83a124fe5be5e2e)
+
+---
+
 ## 📫 Connect With Me
 
 [Email](Jonathonkanderson3@gamil.com)
@@ -47,4 +149,7 @@
 
 [ZeroPower-X Consulting LLC](https://zeropower-xconsultingllc.com/)
 
-[Grafana](https://monitor.zeropower-xconsultingllc.com/public-dashboards/8af2032c7ff340d7a83a124fe5be5e2e)
+
+---
+
+*Building, learning, and improving systems one project at a time.*

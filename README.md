@@ -124,6 +124,8 @@ Areas of focus include:
 
 Bachelor of Science in Computer Information Systems — *In Progress*
 
+GPA - 3.7
+
 **Hack The Box Academy**
 
 Hands-on cybersecurity training — *In Progress*

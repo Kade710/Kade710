@@ -34,6 +34,19 @@ My long-term goal is to develop reliable, scalable systems that combine AI, auto
 
 ## 🚀 Featured Projects
 
+### [EmailSorter](https://github.com/Kade710/EmailSorter)
+
+An AI-powered email classification and spam detection system
+built with Python, PyTorch, Pandas, and TypeScript.
+
+- Gmail IMAP integration
+- Machine learning-based email classification
+- Automated spam detection
+- Structured logging and reporting
+- False-positive protection
+
+**Status:** In Development
+
 ### 🤖 Project S.A.L.L.Y.
 
 **Supervised AI Development and Automation Platform**

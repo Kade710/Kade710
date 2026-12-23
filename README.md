@@ -47,7 +47,7 @@ built with Python, PyTorch, Pandas, and TypeScript.
 
 **Status:** In Development
 
-### Project S.A.L.L.Y. — Private Repository
+### [Project S.A.L.L.Y.](https://github.com/Kade710/SALLY-Showcase)
 
 A locally hosted autonomous software engineering system
 built in Go, designed to independently implement, test,

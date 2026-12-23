@@ -47,22 +47,25 @@ built with Python, PyTorch, Pandas, and TypeScript.
 
 **Status:** In Development
 
-### [Project S.A.L.L.Y.](https://github.com/Kade710/SALLY-Showcase)
+### Project S.A.L.L.Y. — Private Repository
 
-A locally hosted, supervised autonomous software
-development system built in Go.
+A locally hosted autonomous software engineering system
+built in Go, designed to independently implement, test,
+diagnose, and repair software under human supervision.
 
-- Autonomous code generation and repair
-- Isolated development sandboxes
-- Automated build and regression testing
+**Core Technologies:** Go, Ollama, Docker, Git, Local LLMs
+
+**Key Capabilities:**
+- Autonomous software development
+- Isolated development environments
+- Automated regression testing
 - Failure detection and recovery
-- Local LLM integration
-- Human-governed approval and deployment
+- Human-governed approval workflows
 
-**Status:** Active Research and Development
-**Source Code:** Private
-**Organization:** ZeroPower-X Consulting LLC
-### 🖥️ U-Server / Homelab
+**Status:** Active Research & Development
+
+**Repository Access:** Available upon request for qualified
+recruiters, hiring managers, and technical reviewers.
 
 A self-managed Ubuntu-based environment used for software development, containerized applications, AI experimentation, and infrastructure monitoring.
 

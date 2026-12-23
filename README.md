@@ -47,22 +47,21 @@ built with Python, PyTorch, Pandas, and TypeScript.
 
 **Status:** In Development
 
-### 🤖 Project S.A.L.L.Y.
+### [Project S.A.L.L.Y.](https://github.com/Kade710/SALLY-Showcase)
 
-**Supervised AI Development and Automation Platform**
+A locally hosted, supervised autonomous software
+development system built in Go.
 
-An ongoing modular AI development project built primarily in Go, designed to support supervised software development, automated testing, diagnostics, and self-repair workflows.
+- Autonomous code generation and repair
+- Isolated development sandboxes
+- Automated build and regression testing
+- Failure detection and recovery
+- Local LLM integration
+- Human-governed approval and deployment
 
-Key development objectives:
-
-- Human-approved code changes and deployments
-- Isolated development and testing environments
-- Local LLM integration through Ollama
-- Automated diagnostics and repair workflows
-- Future integration with cybersecurity, infrastructure, and research modules
-
-**Status:** Active development
-
+**Status:** Active Research and Development
+**Source Code:** Private
+**Organization:** ZeroPower-X Consulting LLC
 ### 🖥️ U-Server / Homelab
 
 A self-managed Ubuntu-based environment used for software development, containerized applications, AI experimentation, and infrastructure monitoring.

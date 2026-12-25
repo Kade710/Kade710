@@ -10,26 +10,28 @@ Founder of **ZeroPower-X Consulting LLC (ZPX)**
 
 I'm a Computer Information Systems student at Southern New Hampshire University with a focus on software development, artificial intelligence, Linux system administration, cybersecurity, and infrastructure automation.
 
-I enjoy developing practical software solutions, managing self-hosted infrastructure, experimenting with artificial intelligence, and expanding my technical skills through hands-on projects.
+I enjoy developing practical software solutions, managing self-hosted infrastructure, experimenting with artificial intelligence, exploring blockchain technology, and expanding my technical skills through hands-on projects.
 
-My long-term goal is to develop reliable, scalable systems that combine AI, automation, cybersecurity, GPU computing, and distributed computing.
+My long-term goal is to develop reliable, scalable systems that combine AI, automation, cybersecurity, GPU computing, blockchain technology, and distributed computing.
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category              | Technologies                                                 |
-| --------------------- | ------------------------------------------------------------ |
-| Programming           | Go, Python, C++, Rust, TypeScript, SQL, Bash, PowerShell     |
-| GPU Computing         | NVIDIA CUDA, CUDA C++                                        |
-| AI & Machine Learning | PyTorch, Pandas, Ollama, Local LLM Integration               |
-| Databases             | PostgreSQL                                                   |
-| Operating Systems     | Ubuntu, Parrot OS, Windows                                   |
-| Infrastructure        | Docker, SSH, Tailscale                                       |
-| Virtualization        | KVM, QEMU, Libvirt                                           |
-| Development Tools     | Git, GitHub, CMake, Node.js, VS Code                         |
-| Monitoring            | Grafana, Server Monitoring                                   |
-| Cybersecurity         | Network Reconnaissance, System Enumeration, Security Tooling |
+| Category | Technologies |
+|---|---|
+| Programming | Go, Python, C++, Rust, TypeScript, SQL, Bash, PowerShell |
+| Smart Contract Development | Solidity (Learning) |
+| Blockchain & DeFi | Ethereum, Smart Contracts |
+| GPU Computing | NVIDIA CUDA, CUDA C++ |
+| AI & Machine Learning | PyTorch, Pandas, Ollama, Local LLM Integration |
+| Databases | PostgreSQL |
+| Operating Systems | Ubuntu, Parrot OS, Windows |
+| Infrastructure | Docker, SSH, Tailscale |
+| Virtualization | KVM, QEMU, Libvirt |
+| Development Tools | Git, GitHub, CMake, Node.js, VS Code |
+| Monitoring | Grafana, Server Monitoring |
+| Cybersecurity | Network Reconnaissance, System Enumeration, Security Tooling |
 
 *My experience ranges from hands-on software development and infrastructure management to technologies I'm actively learning.*
 
@@ -50,6 +52,7 @@ A locally hosted autonomous software engineering system built in Go, designed to
 - Automated build and regression testing
 - Failure detection and recovery
 - Local AI model integration
+- Memory-backed repair recommendations
 - Human-governed approval workflows
 
 **Status:** Active Research & Development
@@ -150,6 +153,23 @@ Continuing practical cybersecurity education through guided labs, technical exer
 
 ---
 
+## ⛓️ Blockchain & Smart Contract Research
+
+Currently exploring blockchain development, decentralized computing, and smart contract automation through hands-on experimentation and technical research.
+
+**Current Areas of Study:**
+
+- Solidity programming
+- Ethereum smart contract architecture
+- Decentralized finance (DeFi)
+- Smart contract testing and validation
+- Blockchain transaction automation
+- Smart contract security and vulnerability prevention
+
+**Status:** Learning & Experimental Development
+
+---
+
 ## 🏢 ZeroPower-X Consulting LLC
 
 Founder of **ZeroPower-X Consulting LLC (ZPX)**, a technology-focused business providing IT services and developing solutions in software engineering, infrastructure management, artificial intelligence, and automation.
@@ -191,6 +211,10 @@ Hands-on cybersecurity training — *In Progress*
 - Autonomous AI development with human oversight
 - Artificial intelligence and machine learning
 - GPU-accelerated computing
+- Blockchain and decentralized computing
+- Solidity and smart contract development
+- Decentralized finance (DeFi) automation
+- Smart contract security
 - Cybersecurity and security operations
 - Cloud infrastructure and computing
 - Distributed computing
@@ -210,11 +234,11 @@ My self-hosted infrastructure utilizes Grafana for exploring system visibility, 
 
 ## 📫 Connect With Me
 
-[Email](Jonathonkanderson3@gamil.com)
+[Email](mailto:Jonathonkanderson3@gmail.com)
 
-[LinkedIn](www.linkedin.com/in/jonathon-anderson-821476361)
+[LinkedIn](https://www.linkedin.com/in/jonathon-anderson-821476361)
 
-[HackTheBox](https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url)
+[Hack The Box](https://profile.hackthebox.com/profile/019c61b7-de5a-7230-bf6b-4b1209a07aec?utm_medium=copy_url)
 
 [Handshake.ai](https://app.joinhandshake.com/profiles/r35y5d)
 
